@@ -14,6 +14,6 @@ namespace Ecommerce.DTOs
         [Compare("Password")]     //DataAnnotation
         public string Confirm {  get; set; } = string.Empty;
         [Required]
-        public List<int> RolesId {  get; set; } 
+        public string Role { get; set; } = string.Empty;
     }
 }

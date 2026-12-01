@@ -12,7 +12,7 @@ namespace Ecommerce.Controllers
         private readonly EcommerceDbContext _ecommerceDbContext;
         public RoleController(EcommerceDbContext ecommerceDbContext)
         {
-            ecommerceDbContext = _ecommerceDbContext;
+            _ecommerceDbContext = ecommerceDbContext;
         }
         [HttpGet]   //this type of routing is known as attribute routing
         public ActionResult GetAll()
